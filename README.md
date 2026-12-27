@@ -29,4 +29,4 @@ Import repo `AnggaNurSalimDev/Belajar_catur` di https://vercel.com/new; gunakan 
 
 **Catatan:** Web belum tersambung otomatis ke akun ChatGPT. Integrasi API berbayar tidak digunakan. Data sesi disimpan di perangkat saja; menghapus storage browser menghapus progres.
 
-Posisi awal versi ini melanjutkan sesi kedua setelah `1. e3 d5 2. d4 Nf6 3. Nc3 c5 4. dxc5 e6`, sehingga giliran putih pada langkah kelima.
+Setiap sesi baru dimulai dari posisi standar awal catur dengan giliran putih, untuk latihan lima langkah putih.
